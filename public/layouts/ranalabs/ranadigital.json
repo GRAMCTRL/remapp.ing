@@ -1,7 +1,7 @@
 {
   "$schema": "../layout_schema.json",
   "name": "Rana Digital",
-  "deviceName": "Rana Digital",
+  "pattern": "/^(Rana Digital|ranadigital)$/",
   "viewport": [1000, 600],
   "modes": {
     "melee": {
@@ -100,13 +100,11 @@
     "fgc": {
       "bindings": [
         ["48", "start"],
-        ["3", "left_stick_click"],
-        ["2", "left_stick_left"],
-        ["1", "left_stick_down"],
-        ["0", "left_stick_right"],
-        ["4", "left_stick_up"],
-        ["32", "left_stick_up"],
-        ["33", "my"],
+        ["2", "dpad_left"],
+        ["1", "dpad_down"],
+        ["0", "dpad_right"],
+        ["32", "dpad_up"],
+        ["33", "left_stick_click"],
         ["20", "x"],
         ["21", "y"],
         ["22", "right_shoulder"],
@@ -116,12 +114,12 @@
         ["18", "right_trigger"],
         ["19", "left_trigger"],
         ["40", "right_stick_click"],
-        ["43", "left_stick_up"],
-        ["42", "left_stick_click"]
+        ["42", "select"],
+        ["41", "home"]
       ],
       "socd": [
-        ["left_stick_left", "left_stick_right", "neutral"],
-        ["left_stick_up", "left_stick_down", "neutral"]
+        ["dpad_left", "dpad_right", "neutral"],
+        ["dpad_down", "dpad_up", "neutral"]
       ]
     },
     "rivals_of_aether": {
